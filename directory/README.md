@@ -1,4 +1,4 @@
-# Kohn Ensemble Core (v0.16.4)
+# Kohn Ensemble Core (v0.16.5)
 
 A three-agent research team instructed not to invent: a coordinator for computational materials science (DFT and beyond), a literature verifier set up to resolve DOIs and report values with their conditions, and a scientific writing editor, under explicit rules against fabricated data.
 
@@ -85,6 +85,12 @@ proof. Nothing is published, pushed or submitted without you. Every result must 
 - **Nothing runs.** The plugin has text files and an icon: no hook, script, server or telemetry.
 - **The agents have no shell.** They read and edit files, search and fetch web pages with Claude's own tools, under your permission
   settings. They cannot run code, submit jobs, push or delete folders. Run the code they propose yourself.
+- **Services that may receive data.** When you ask for a literature check, the agents send the search terms, titles or DOIs to
+  Crossref (api.crossref.org), arXiv (export.arxiv.org), OpenAlex (api.openalex.org), Semantic Scholar (api.semanticscholar.org) or
+  doi.org. A web search or page you ask for goes through Claude's web tools to the sites involved, for example publishers or software
+  manuals. Agents are instructed never to send your identity or email. Do not put confidential text in a search.
+- **Personal data.** The agents read the files you point to and public bibliographic records, which contain authors' names. The plugin has
+  no service and retains nothing; at your request an agent can write such names into files of your project, for example a bibliography.
 - **No persistent agent memory.** The repository https://github.com/fronzi/kohn-ensemble-core also has a version for Claude Code with
   agent memory, a safety guard and a one-agent mode.
 
