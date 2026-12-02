@@ -1,0 +1,37 @@
+{
+  "name": "kohn-ensemble-core",
+  "displayName": "Kohn Ensemble Core",
+  "version": "0.16.0",
+  "description": "A three-agent research team instructed not to invent: a coordinator for computational materials science (DFT and beyond), a literature verifier set up to resolve DOIs and report values with their conditions, and a scientific writing editor, under explicit rules against fabricated data.",
+  "author": {
+    "name": "Kohn Ensemble"
+  },
+  "homepage": "https://github.com/fronzi/kohn-ensemble-core",
+  "repository": "https://github.com/fronzi/kohn-ensemble-core",
+  "license": "Apache-2.0",
+  "documentationUrl": "https://github.com/fronzi/kohn-ensemble-core#readme",
+  "supportUrl": "https://github.com/fronzi/kohn-ensemble-core/issues",
+  "privacyPolicyUrl": "https://github.com/fronzi/kohn-ensemble-core/blob/main/PRIVACY.md",
+  "icon": "./assets/icon.png",
+  "keywords": [
+    "science",
+    "research",
+    "multi-agent",
+    "materials-science",
+    "dft",
+    "computational-physics",
+    "literature",
+    "citations",
+    "doi",
+    "scientific-writing",
+    "research-integrity"
+  ],
+  "userConfig": {
+    "safety_guard": {
+      "type": "boolean",
+      "title": "Safety guard",
+      "description": "Block HPC job submission, git push, rm -rf and reading secret files by agents (recommended).",
+      "default": true
+    }
+  }
+}
