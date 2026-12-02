@@ -1,10 +1,10 @@
 ![Kohn Ensemble](assets/logo.png)
 
-# Kohn Ensemble Core (v0.16.5)
+# Kohn Ensemble Core (v0.16.6)
 
-A three-agent research team instructed not to invent: a coordinator for computational materials science (DFT and beyond), a literature verifier set up to resolve DOIs and report values with their conditions, and a scientific writing editor, under explicit rules against fabricated data.
+Free demo of Kohn Ensemble. A three-agent research team instructed not to invent: a coordinator for computational materials science (DFT and beyond), a literature verifier set up to resolve DOIs and report values with their conditions, and a scientific writing editor, under explicit rules against fabricated data.
 
-This is the Core (demo) edition: three agents and seven general skills. It is complete and free to use; what the full edition adds is listed below.
+This is the **free demo** (Core edition): three agents and seven general skills, under Apache-2.0. You only need your own Claude plan. What the full edition adds is listed below.
 
 ## Install
 ```bash
@@ -56,7 +56,9 @@ tasks there were more), and the token cost was several times higher. All limits:
 
 
 ## What the full edition adds (not included here)
-This demo works on its own. The full Kohn Ensemble edition is a separate product with a separate licence; none of the following is installed by this plugin.
+**This plugin is a free demo** and works on its own. The full edition will be a paid product with a separate licence; it is not on sale yet, and none of the following is installed by this plugin.
+
+The full edition: ten specialist agents for research groups in materials science, physics and chemistry, covering theory, chemistry, experiment, machine learning, scientific software, grants and slides, with DFT and HPC workflows. Like the demo, it runs on your own Claude plan.
 
 **7 more agents**
 
@@ -84,6 +86,8 @@ This demo works on its own. The full Kohn Ensemble edition is a separate product
 | theoretical-physics | derivations and proofs with explicit checks |
 
 It also has round tables: several agents assess a question independently, then criticise each other.
+
+Questions about the full edition: open an issue at https://github.com/fronzi/kohn-ensemble-core/issues. Issues are public: do not include personal or confidential information.
 
 ## Rules the agents follow
 The agents are instructed not to invent numbers, results or citations; they can still make mistakes. A value should be taken from a source they name, computed in

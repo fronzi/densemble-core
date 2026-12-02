@@ -1,8 +1,8 @@
 {
   "name": "kohn-ensemble-core",
   "displayName": "Kohn Ensemble Core",
-  "version": "0.16.5",
-  "description": "A three-agent research team instructed not to invent: a coordinator for computational materials science (DFT and beyond), a literature verifier set up to resolve DOIs and report values with their conditions, and a scientific writing editor, under explicit rules against fabricated data.",
+  "version": "0.16.6",
+  "description": "Free demo of Kohn Ensemble. A three-agent research team instructed not to invent: a coordinator for computational materials science (DFT and beyond), a literature verifier set up to resolve DOIs and report values with their conditions, and a scientific writing editor, under explicit rules against fabricated data.",
   "author": {
     "name": "Kohn Ensemble"
   },
@@ -14,6 +14,7 @@
   "privacyPolicyUrl": "https://github.com/fronzi/kohn-ensemble-core/blob/main/directory/PRIVACY.md",
   "icon": "./.claude-plugin/icon.png",
   "keywords": [
+    "demo",
     "science",
     "research",
     "multi-agent",

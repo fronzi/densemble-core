@@ -1,6 +1,8 @@
 # The full edition
 
-This demo works on its own. The full Kohn Ensemble edition is a separate product with a separate licence; none of the following is installed by this plugin.
+**This plugin is a free demo** and works on its own. The full edition will be a paid product with a separate licence; it is not on sale yet, and none of the following is installed by this plugin.
+
+The full edition: ten specialist agents for research groups in materials science, physics and chemistry, covering theory, chemistry, experiment, machine learning, scientific software, grants and slides, with DFT and HPC workflows. Like the demo, it runs on your own Claude plan.
 
 **7 more agents**
 
@@ -29,6 +31,8 @@ This demo works on its own. The full Kohn Ensemble edition is a separate product
 
 It also has round tables: several agents assess a question independently, then criticise each other.
 
+Questions about the full edition: open an issue at https://github.com/fronzi/kohn-ensemble-core/issues. Issues are public: do not include personal or confidential information.
+
 ## Demo and full edition
 | | Demo (this plugin) | Full edition |
 |---|---|---|
@@ -53,4 +57,4 @@ It also has round tables: several agents assess a question independently, then c
 The pilot in [EVALUATION.md](EVALUATION.md) is for the complete team at version 0.6.0. hopper was added later and was not evaluated.
 
 ## Availability
-The full edition is not published yet. Questions: use the Issues page of this repository.
+The full edition is not on sale yet.
