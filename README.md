@@ -1,4 +1,6 @@
-# Kohn Ensemble Core (v0.16.0)
+![Kohn Ensemble](assets/logo.png)
+
+# Kohn Ensemble Core (v0.16.1)
 
 A three-agent research team instructed not to invent: a coordinator for computational materials science (DFT and beyond), a literature verifier set up to resolve DOIs and report values with their conditions, and a scientific writing editor, under explicit rules against fabricated data.
 
@@ -32,7 +34,9 @@ Ask kohn a question that needs both physics and sources, for example: *"Which fu
 
 ## Evaluation
 **This edition was not evaluated.** Pilot of the complete team, version 0.6.0, against plain Claude Code (one repetition per
-task, tasks written by the author, blind language-model judge):
+task, tasks written by the author, blind language-model judge).
+
+**Where the team did better:** it met 59 of 59 pre-set criteria (plain Claude: 51.5); it scored higher in 7 of 16 tasks and lower in 0 (equal in 9); the judge preferred it in 10 tasks, plain Claude in 4, with 2 ties.
 
 | Tasks | n | Criteria met, team | Criteria met, plain Claude | Preferred: team / plain / tie | False or unsourced statements: team / plain | Tokens, team / plain |
 |---|---|---|---|---|---|---|
@@ -43,6 +47,13 @@ task, tasks written by the author, blind language-model judge):
 
 The difference in preference is not statistically significant, unsourced statements were not clearly reduced (on neutral
 tasks there were more), and the token cost was several times higher. All limits: [docs/EVALUATION.md](docs/EVALUATION.md).
+
+## Documentation
+- [Demo guide](docs/DEMO.md): which agent for what, skills, cost, limits.
+- [The full edition](docs/FULL_EDITION.md): agents, tools, comparison with this demo.
+- [Tests](docs/TESTS.md): automatic tests and the live run of the examples.
+- [Evaluation](docs/EVALUATION.md): comparison with plain Claude, with all limits.
+
 
 ## What the full edition adds (not included here)
 This demo works on its own. The full Kohn Ensemble edition is a separate product with a separate licence; none of the following is installed by this plugin.
