@@ -1,6 +1,6 @@
 ![Kohn Ensemble](assets/logo.png)
 
-# Kohn Ensemble Core (v0.16.1)
+# Kohn Ensemble Core (v0.16.2)
 
 A three-agent research team instructed not to invent: a coordinator for computational materials science (DFT and beyond), a literature verifier set up to resolve DOIs and report values with their conditions, and a scientific writing editor, under explicit rules against fabricated data.
 
