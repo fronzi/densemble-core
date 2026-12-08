@@ -1,4 +1,4 @@
-# Privacy policy — Kohn Ensemble Core
+# Privacy policy — Densemble Core
 
 Effective 2026-12-02.
 
@@ -7,4 +7,4 @@ Effective 2026-12-02.
 - **What leaves your computer:** your conversation is processed by Claude under your agreement with Anthropic. When
   you ask for a literature or documentation check, the agents use Claude's web tools to query
   public services (Crossref, arXiv, OpenAlex, Semantic Scholar, doi.org, and the pages you ask for); those services see the query.
-- **Questions:** open an issue at https://github.com/fronzi/kohn-ensemble-core/issues (do not include private data).
+- **Questions:** open an issue at https://github.com/fronzi/densemble-core/issues (do not include private data).

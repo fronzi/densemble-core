@@ -1,11 +1,11 @@
 #!/bin/sh
-# Kohn Ensemble safety guard (PreToolUse hook). Blocks what the repository install denies in
+# Densemble safety guard (PreToolUse hook). Blocks what the repository install denies in
 # .claude/settings.json: HPC job submission/cancellation, git push, recursive forced deletion, and reading
 # secret files. Exit code 2 blocks the call and shows the reason to Claude. Switch off with the plugin
 # option `safety_guard` (exported as CLAUDE_PLUGIN_OPTION_SAFETY_GUARD).
 [ "${CLAUDE_PLUGIN_OPTION_SAFETY_GUARD:-true}" = "false" ] && exit 0
 input=$(cat)
-block() { echo "Kohn Ensemble safety guard: $1 The user must do this themselves." >&2; exit 2; }
+block() { echo "Densemble safety guard: $1 The user must do this themselves." >&2; exit 2; }
 cmd=$(printf '%s' "$input" | tr '\n' ' ')
 case "$cmd" in
   *'"tool_name":"Bash"'*|*'"tool_name": "Bash"'*)

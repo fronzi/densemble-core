@@ -22,7 +22,7 @@ def bash(cmd):
 class Files(unittest.TestCase):
     def test_manifest_and_agents(self):
         m = json.loads((ROOT / ".claude-plugin" / "plugin.json").read_text())
-        self.assertEqual((m["name"], m["license"]), ("kohn-ensemble-core", "Apache-2.0"))
+        self.assertEqual((m["name"], m["license"]), ("densemble-core", "Apache-2.0"))
         self.assertEqual(sorted(p.stem for p in (ROOT / "agents").glob("*.md")), ["garfield", "kohn", "levi"])
         for f in ("LICENSE", "NOTICE", "PRIVACY.md", "docs/DEMO.md", "docs/FULL_EDITION.md", "docs/EVALUATION.md"):
             self.assertTrue((ROOT / f).is_file(), f)

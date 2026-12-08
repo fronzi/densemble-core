@@ -43,8 +43,7 @@ the repository, secrets or confidential data, speculation.
    acting agent and labelled `source: <agent>`.
 5. Memory belongs to the current project. If the lesson is general and useful to every project,
    offer the PI to promote it: rewrite it generically (no data, numbers or details of the research)
-   as a skill, knowledge entry or agent rule in `kohn-ensemble/` and follow
-   `${CLAUDE_PLUGIN_ROOT}/docs/implementation/PROJECTS.md` §3. Never copy project memory into the master.
+   as a project skill (skill `new-skill`). Never copy project data into a skill.
 6. If `MEMORY.md` approaches 150 lines, propose consolidation to the PI. Never delete entries
    silently.
 7. Tell the PI, in one line, what was saved and where.

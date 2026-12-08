@@ -1,5 +1,5 @@
 #!/bin/sh
-# Kohn Ensemble in-session solo mode (PreToolUse hook on the Agent tool). The skill solo-mode writes
+# Densemble in-session solo mode (PreToolUse hook on the Agent tool). The skill solo-mode writes
 # <project>/.claude/solo-sessions/<CLAUDE_PID>; while that file exists for the running session, consultations of other
 # agents are blocked (exit 2). Other sessions are not affected. Reads nothing else and writes nothing.
 cat >/dev/null

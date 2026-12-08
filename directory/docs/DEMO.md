@@ -1,4 +1,4 @@
-# Demo guide (Kohn Ensemble Core)
+# Demo guide (Densemble Core)
 
 Three agents for research in computational materials science. They assist a researcher; a qualified person must check
 every result.

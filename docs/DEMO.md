@@ -1,11 +1,11 @@
-# Demo guide (Kohn Ensemble Core)
+# Demo guide (Densemble Core)
 
 Three agents for research in computational materials science. They assist a researcher; a qualified person must check
 every result.
 
 ## Start
 1. Install the plugin (see the README), then open a new Claude Code session in your project.
-2. Ask *"use kohn: ..."*, or start directly as kohn: `claude --agent kohn-ensemble-core:kohn`.
+2. Ask *"use kohn: ..."*, or start directly as kohn: `claude --agent densemble-core:kohn`.
 
 ## Which agent for what
 | You want | Ask | Example |

@@ -1,4 +1,4 @@
-# Privacy policy — Kohn Ensemble Core
+# Privacy policy — Densemble Core
 
 Effective 2026-12-02.
 
@@ -11,4 +11,4 @@ Effective 2026-12-02.
   public services (for example doi.org, Crossref, arXiv); those services see the query.
 - **Hooks:** `scripts/guard.sh` and `scripts/solo-session.sh` read the pending tool call on your computer, and neither store
   nor send it.
-- **Questions:** open an issue at https://github.com/fronzi/kohn-ensemble-core/issues (do not include private data).
+- **Questions:** open an issue at https://github.com/fronzi/densemble-core/issues (do not include private data).

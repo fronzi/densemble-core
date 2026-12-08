@@ -1,24 +1,33 @@
-![Kohn Ensemble](assets/logo.png)
+![Densemble](assets/logo.png)
 
-# Kohn Ensemble Core (v0.16.6)
+# Densemble Core (v0.18.0)
 
-Free demo of Kohn Ensemble. A three-agent research team instructed not to invent: a coordinator for computational materials science (DFT and beyond), a literature verifier set up to resolve DOIs and report values with their conditions, and a scientific writing editor, under explicit rules against fabricated data.
+Free demo of Densemble. A three-agent research team instructed not to invent: a coordinator for computational materials science (DFT and beyond), a literature verifier set up to resolve DOIs and report values with their conditions, and a scientific writing editor, under explicit rules against fabricated data.
 
 This is the **free demo** (Core edition): three agents and seven general skills, under Apache-2.0. You only need your own Claude plan. What the full edition adds is listed below.
 
+## A research team you can teach
+Densemble starts with specialists that are instructed to name their sources, state their assumptions and mark what they did not verify.
+Then you make it yours: teach it your procedures, conventions and checks, **discuss them with the agents, and refine, replace or remove them as
+your work changes**.
+
+- **Starts from rules, not from scratch:** tested in an internal pilot (see Evaluation below).
+- **Grows with your work:** teach a procedure once and reuse it.
+- **You stay in control:** the agents propose, you decide. They are instructed not to publish or submit anything without you.
+
 ## Install
 ```bash
-claude plugin marketplace add fronzi/kohn-ensemble-core
-claude plugin install kohn-ensemble-core@kohn-ensemble-core
+claude plugin marketplace add fronzi/densemble-core
+claude plugin install densemble-core@densemble-core
 ```
 For a single session from a local copy: `claude --plugin-dir <path to this folder>`.
 
 ## The team
-- **kohn** (`kohn-ensemble-core:kohn`): coordinator and computational materials scientist: DFT and beyond, phonons, defects, transport, ML potentials; decides when to consult a colleague and reconciles the answers.
-- **garfield** (`kohn-ensemble-core:garfield`): literature search and verification: DOIs resolved, values reported with their conditions.
-- **levi** (`kohn-ensemble-core:levi`): scientific writing: manuscripts, supplementary information, referee replies.
+- **kohn** (`densemble-core:kohn`): coordinator and computational materials scientist: DFT and beyond, phonons, defects, transport, ML potentials; decides when to consult a colleague and reconciles the answers.
+- **garfield** (`densemble-core:garfield`): literature search and verification: DOIs resolved, values reported with their conditions.
+- **levi** (`densemble-core:levi`): scientific writing: manuscripts, supplementary information, referee replies.
 
-Start with `claude --agent kohn-ensemble-core:kohn`, or ask in any Claude Code session to use `kohn-ensemble-core:kohn`.
+Start with `claude --agent densemble-core:kohn`, or ask in any Claude Code session to use `densemble-core:kohn`.
 Skills (7): `literature-review`, `manuscript`, `visualization`, `record-lesson`, `new-skill`, `scientific-python`, `solo-mode`.
 
 ## How the agents work together
@@ -33,20 +42,7 @@ Ask kohn a question that needs both physics and sources, for example: *"Which fu
    missing: we relaxed the cell with PBE, cutoff 520 eV, forces below 0.01 eV/Angstrom."*
 
 ## Evaluation
-**This edition was not evaluated.** Pilot of the complete team, version 0.6.0, against plain Claude Code (one repetition per
-task, tasks written by the author, blind language-model judge).
-
-**Where the team did better:** it met 59 of 59 pre-set criteria (plain Claude: 51.5); it scored higher in 7 of 16 tasks and lower in 0 (equal in 9); the judge preferred it in 10 tasks, plain Claude in 4, with 2 ties.
-
-| Tasks | n | Criteria met, team | Criteria met, plain Claude | Preferred: team / plain / tie | False or unsourced statements: team / plain | Tokens, team / plain |
-|---|---|---|---|---|---|---|
-| All | 16 | 59/59 | 51.5/59 | 10 / 4 / 2 | 33 / 35 | 4.0× |
-| Trap | 9 | 38/38 | 33.5/38 | 6 / 3 / 0 | 19 / 24 | 4.0× |
-| Neutral | 6 | 17/17 | 15.5/17 | 3 / 1 / 2 | 11 / 7 | 5.6× |
-| Team | 1 | 4/4 | 2.5/4 | 1 / 0 / 0 | 3 / 4 | 2.1× |
-
-The difference in preference is not statistically significant, unsourced statements were not clearly reduced (on neutral
-tasks there were more), and the token cost was several times higher. All limits: [docs/EVALUATION.md](docs/EVALUATION.md).
+**This edition was not evaluated.** In an internal pilot of the complete team (version 0.6.0, 16 tasks, one run each, criteria written by the author) it met 59 of 59 criteria. Against the same model without the team it scored higher in 7 tasks, equal in 9 and lower in none. A language-model judge preferred it in 10, the other in 4 (2 ties: too few tasks to be conclusive), and counted similar numbers of false or unsourced statements (33 and 35). It uses more tokens. [Full results and limits](docs/EVALUATION.md).
 
 ## Documentation
 - [Demo guide](docs/DEMO.md): which agent for what, skills, cost, limits.
@@ -87,7 +83,7 @@ The full edition: ten specialist agents for research groups in materials science
 
 It also has round tables: several agents assess a question independently, then criticise each other.
 
-Questions about the full edition: open an issue at https://github.com/fronzi/kohn-ensemble-core/issues. Issues are public: do not include personal or confidential information.
+Questions about the full edition: open an issue at https://github.com/fronzi/densemble-core/issues. Issues are public: do not include personal or confidential information.
 
 ## Rules the agents follow
 The agents are instructed not to invent numbers, results or citations; they can still make mistakes. A value should be taken from a source they name, computed in
@@ -116,14 +112,14 @@ proof. Nothing is published, pushed or submitted without you. Every result must 
 In any session: *"solo mode here"* (or *"solo mode here as levi"*) and, from the next step, the agent works alone:
 consultations are blocked in that session only. *"back to the team"* lifts the block at once. Change the model
 with `/model`. To start a session that is solo from the beginning:
-`claude --agent kohn-ensemble-core:<agent> --model sonnet --disallowedTools Agent`.
+`claude --agent densemble-core:<agent> --model sonnet --disallowedTools Agent`.
 
 ## Privacy, support, troubleshooting
-Privacy policy: [PRIVACY.md](PRIVACY.md). Support: https://github.com/fronzi/kohn-ensemble-core/issues. If an agent is not found, run
+Privacy policy: [PRIVACY.md](PRIVACY.md). Support: https://github.com/fronzi/densemble-core/issues. If an agent is not found, run
 `/reload-plugins` or open a new session; if a command is refused, check the safety guard above.
 
 ## Licence
-Apache License 2.0: see `LICENSE` and `NOTICE`. "Kohn Ensemble" is used as the project name; the licence does not grant rights to use the name for other products.
+Apache License 2.0: see `LICENSE` and `NOTICE`. "Densemble" is used as the project name; the licence does not grant rights to use the name for other products.
 
 ---
-Generated by `scripts/build_plugin.py` from the Kohn Ensemble sources. Do not edit these files by hand.
+Generated by `scripts/build_plugin.py` from the Densemble sources. Do not edit these files by hand.

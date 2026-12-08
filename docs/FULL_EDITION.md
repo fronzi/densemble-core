@@ -31,7 +31,7 @@ The full edition: ten specialist agents for research groups in materials science
 
 It also has round tables: several agents assess a question independently, then criticise each other.
 
-Questions about the full edition: open an issue at https://github.com/fronzi/kohn-ensemble-core/issues. Issues are public: do not include personal or confidential information.
+Questions about the full edition: open an issue at https://github.com/fronzi/densemble-core/issues. Issues are public: do not include personal or confidential information.
 
 ## Demo and full edition
 | | Demo (this plugin) | Full edition |

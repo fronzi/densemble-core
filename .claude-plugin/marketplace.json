@@ -1,12 +1,12 @@
 {
-  "name": "kohn-ensemble-core",
-  "description": "Kohn Ensemble Core: Free demo of Kohn Ensemble. A three-agent research team instructed not to invent: a coordinator for computational materials science (DFT and beyond), a literature verifier set up to resolve DOIs and report values with their conditions, and a scientific writing editor, under explicit rules against fabricated data.",
+  "name": "densemble-core",
+  "description": "Densemble Core: Free demo of Densemble. A three-agent research team instructed not to invent: a coordinator for computational materials science (DFT and beyond), a literature verifier set up to resolve DOIs and report values with their conditions, and a scientific writing editor, under explicit rules against fabricated data.",
   "owner": {
-    "name": "Kohn Ensemble"
+    "name": "Densemble"
   },
   "plugins": [
     {
-      "name": "kohn-ensemble-core",
+      "name": "densemble-core",
       "source": "./"
     }
   ]
