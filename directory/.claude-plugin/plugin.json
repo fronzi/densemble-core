@@ -1,7 +1,7 @@
 {
   "name": "densemble-core",
   "displayName": "Densemble Core",
-  "version": "0.18.2",
+  "version": "0.18.3",
   "description": "Free demo of Densemble. A three-agent research team instructed not to invent: a coordinator for computational materials science (DFT and beyond), a literature verifier set up to resolve DOIs and report values with their conditions, and a scientific writing editor, under explicit rules against fabricated data.",
   "author": {
     "name": "Densemble"
